@@ -1,0 +1,11 @@
+{
+  "count": 6,
+  "pillars": [
+    { "number": "I", "id": "human-skills", "title": "Human Skills Foundation", "url": "https://www.dramitpurifoundation.org/pillars/human-skills/" },
+    { "number": "II", "id": "arts-expression", "title": "Arts & Creative Expression", "url": "https://www.dramitpurifoundation.org/pillars/arts-expression/" },
+    { "number": "III", "id": "human-ai-collab", "title": "Human-AI Collaboration Practice", "url": "https://www.dramitpurifoundation.org/pillars/human-ai-collab/" },
+    { "number": "IV", "id": "healthcare-research", "title": "Research Acceleration: Medicine & Healthcare", "url": "https://www.dramitpurifoundation.org/pillars/healthcare-research/" },
+    { "number": "V", "id": "education", "title": "Education Transformation", "url": "https://www.dramitpurifoundation.org/pillars/education/" },
+    { "number": "VI", "id": "physical-ai", "title": "Physical AI & Embodied Intelligence", "url": "https://www.dramitpurifoundation.org/pillars/physical-ai/" }
+  ]
+}

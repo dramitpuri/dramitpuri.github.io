@@ -1,0 +1,47 @@
+{
+  "name": "Dr. Amit Puri Foundation Agent",
+  "description": "Authoritative Foundation framework, Six Strategic Pillars, Ingenuity Ladder theory of change, and empirical research archive.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://www.dramitpurifoundation.org/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Dr. Amit Puri Foundation",
+    "url": "https://www.dramitpurifoundation.org/"
+  },
+  "documentationUrl": "https://www.dramitpurifoundation.org/agent-instructions.md",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "get-foundation-overview",
+      "name": "Foundation Mission & Ingenuity Ladder",
+      "description": "Retrieve mission, vision, Three-Tier Ingenuity Ladder, and leadership profile for Dr. Amit Puri Foundation.",
+      "tags": ["foundation", "ingenuity-ladder", "human-ai"],
+      "examples": ["What is the Ingenuity Ladder theory of change?"]
+    },
+    {
+      "id": "list-strategic-pillars",
+      "name": "List Six Strategic Pillars",
+      "description": "Query the six strategic pillars across human skills, arts, collaboration, healthcare, education, and physical AI.",
+      "tags": ["pillars", "arts", "physical-ai", "education", "healthcare"],
+      "examples": ["Explain Pillar VI: Physical AI & Embodied Intelligence"]
+    },
+    {
+      "id": "list-research-publications",
+      "name": "Retrieve Empirical Research Studies",
+      "description": "Access empirical papers on Hybrid RAG, Cloud/LCNC TCO, and Microservices Code Smells.",
+      "tags": ["research", "rag", "lcnc", "microservices"],
+      "examples": ["List Dr. Amit Puri's empirical research papers and DOIs"]
+    }
+  ]
+}

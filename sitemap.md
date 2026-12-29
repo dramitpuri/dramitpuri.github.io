@@ -1,0 +1,31 @@
+# Sitemap — https://www.dramitpurifoundation.org/
+
+Canonical XML Sitemap: [sitemap.xml](https://www.dramitpurifoundation.org/sitemap.xml)
+
+## Core Pages (HTML & Markdown)
+- [Home](https://www.dramitpurifoundation.org/) ([Markdown](https://www.dramitpurifoundation.org/index.md))
+- [Six Strategic Pillars](https://www.dramitpurifoundation.org/pillars/) ([Markdown](https://www.dramitpurifoundation.org/pillars/index.md))
+  - [Pillar I: Human Skills Foundation](https://www.dramitpurifoundation.org/pillars/human-skills/) ([Markdown](https://www.dramitpurifoundation.org/pillars/human-skills/index.md))
+  - [Pillar II: Arts & Creative Expression](https://www.dramitpurifoundation.org/pillars/arts-expression/) ([Markdown](https://www.dramitpurifoundation.org/pillars/arts-expression/index.md))
+  - [Pillar III: Human-AI Collaboration](https://www.dramitpurifoundation.org/pillars/human-ai-collab/) ([Markdown](https://www.dramitpurifoundation.org/pillars/human-ai-collab/index.md))
+  - [Pillar IV: Healthcare Research](https://www.dramitpurifoundation.org/pillars/healthcare-research/) ([Markdown](https://www.dramitpurifoundation.org/pillars/healthcare-research/index.md))
+  - [Pillar V: Education Transformation](https://www.dramitpurifoundation.org/pillars/education/) ([Markdown](https://www.dramitpurifoundation.org/pillars/education/index.md))
+  - [Pillar VI: Physical AI & Robotics](https://www.dramitpurifoundation.org/pillars/physical-ai/) ([Markdown](https://www.dramitpurifoundation.org/pillars/physical-ai/index.md))
+- [Ingenuity Ladder & Framework](https://www.dramitpurifoundation.org/framework/) ([Markdown](https://www.dramitpurifoundation.org/framework/index.md))
+- [Affiliated Ecosystem](https://www.dramitpurifoundation.org/ecosystem/) ([Markdown](https://www.dramitpurifoundation.org/ecosystem/index.md))
+- [About & Founder](https://www.dramitpurifoundation.org/about/) ([Markdown](https://www.dramitpurifoundation.org/about/index.md))
+- [Research Hub](https://www.dramitpurifoundation.org/research/) ([Markdown](https://www.dramitpurifoundation.org/research/index.md))
+  - [Cloud Transformation & LCNC](https://www.dramitpurifoundation.org/research/cloud-transformation-lcnc/) ([Markdown](https://www.dramitpurifoundation.org/research/cloud-transformation-lcnc/index.md))
+  - [Code Smells: Microservices vs Monoliths](https://www.dramitpurifoundation.org/research/code-smells-microservices-vs-monoliths/) ([Markdown](https://www.dramitpurifoundation.org/research/code-smells-microservices-vs-monoliths/index.md))
+  - [Hybrid Search & RAG Architecture](https://www.dramitpurifoundation.org/research/hybrid-search-rag-architecture/) ([Markdown](https://www.dramitpurifoundation.org/research/hybrid-search-rag-architecture/index.md))
+
+## Discovery & Protocol Manifests
+- [LLMs Guide](https://www.dramitpurifoundation.org/llms.txt)
+- [Full LLM Context](https://www.dramitpurifoundation.org/llms-full.txt)
+- [Agent Instructions](https://www.dramitpurifoundation.org/agent-instructions.md)
+- [OpenAPI 3.1.0](https://www.dramitpurifoundation.org/openapi.json)
+- [API Catalog](https://www.dramitpurifoundation.org/.well-known/api-catalog)
+- [AI Catalog](https://www.dramitpurifoundation.org/.well-known/ai-catalog.json)
+- [A2A Agent Card](https://www.dramitpurifoundation.org/.well-known/agent-card.json)
+- [Agent Skills Index](https://www.dramitpurifoundation.org/.well-known/agent-skills/index.json)
+- [MCP Server Card](https://www.dramitpurifoundation.org/mcp/server-card)

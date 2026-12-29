@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "org.dramitpurifoundation/portal",
+  "version": "1.0.0",
+  "title": "Dr. Amit Puri Foundation MCP Server",
+  "description": "Read-only Strategic Pillars, Ingenuity Ladder, and empirical research for Dr. Amit Puri Foundation.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.dramitpurifoundation.org/mcp"
+    }
+  ]
+}

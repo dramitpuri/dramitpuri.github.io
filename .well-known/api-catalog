@@ -1,0 +1,46 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.dramitpurifoundation.org/api/",
+      "service-desc": [
+        {
+          "href": "https://www.dramitpurifoundation.org/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.dramitpurifoundation.org/agent-instructions.md",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.dramitpurifoundation.org/api/health.json",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.dramitpurifoundation.org/mcp",
+      "service-desc": [
+        {
+          "href": "https://www.dramitpurifoundation.org/mcp/server-card",
+          "type": "application/mcp-server-card+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.dramitpurifoundation.org/agent-instructions.md",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.dramitpurifoundation.org/api/health.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

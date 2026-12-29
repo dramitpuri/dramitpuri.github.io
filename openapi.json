@@ -1,0 +1,141 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Dr. Amit Puri Foundation Read-Only API",
+    "version": "1.0.0",
+    "description": "Read-only machine-readable endpoints for the Dr. Amit Puri Foundation mission, Strategic Pillars, and empirical research publications. Versioning policy: versioned under v1 (X-API-Version: v1); deprecation notices are announced at least 6 months in advance with Sunset and Deprecation headers.",
+    "contact": {
+      "name": "Dr. Amit Puri Foundation",
+      "url": "https://www.dramitpurifoundation.org/about/",
+      "email": "info@amitpuri.com"
+    },
+    "x-api-versioning-policy": {
+      "current_version": "v1",
+      "supported_versions": ["v1"],
+      "header": "X-API-Version",
+      "deprecation_policy": "6-month advance notice via Sunset header before breaking changes."
+    }
+  },
+  "servers": [
+    { "url": "https://www.dramitpurifoundation.org", "description": "Production site" }
+  ],
+  "components": {
+    "parameters": {
+      "ApiVersion": {
+        "name": "X-API-Version",
+        "in": "header",
+        "required": false,
+        "schema": { "type": "string", "default": "v1", "enum": ["v1"] },
+        "description": "Optional API version selector (defaults to v1)."
+      }
+    },
+    "schemas": {
+      "ProblemDetails": {
+        "type": "object",
+        "required": ["type", "title", "status", "code", "detail"],
+        "properties": {
+          "type": { "type": "string", "format": "uri" },
+          "title": { "type": "string" },
+          "status": { "type": "integer" },
+          "code": { "type": "string" },
+          "detail": { "type": "string" },
+          "resolution": { "type": "string" }
+        }
+      },
+      "HealthStatus": {
+        "type": "object",
+        "required": ["status", "service", "version"],
+        "properties": {
+          "status": { "type": "string", "example": "pass" },
+          "service": { "type": "string", "example": "www.dramitpurifoundation.org" },
+          "version": { "type": "string", "example": "1.0.0" }
+        }
+      },
+      "FoundationOverview": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "mission": { "type": "string" },
+          "ingenuityLadder": { "type": "array", "items": { "type": "object" } },
+          "affiliates": { "type": "array", "items": { "type": "object" } }
+        }
+      },
+      "PillarsList": {
+        "type": "object",
+        "properties": {
+          "pillars": { "type": "array", "items": { "type": "object" } }
+        }
+      },
+      "ResearchList": {
+        "type": "object",
+        "properties": {
+          "studies": { "type": "array", "items": { "type": "object" } }
+        }
+      }
+    },
+    "responses": {
+      "BadRequest": { "description": "Invalid request", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "NotFound": { "description": "Resource not found", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "RateLimited": { "description": "Rate limit exceeded", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "ServerError": { "description": "Internal server error", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } }
+    }
+  },
+  "paths": {
+    "/api/foundation.json": {
+      "get": {
+        "operationId": "getFoundationOverview",
+        "summary": "Retrieve Foundation mission, Ingenuity Ladder, founder, and affiliates",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Foundation metadata JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/FoundationOverview" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    },
+    "/api/pillars.json": {
+      "get": {
+        "operationId": "listStrategicPillars",
+        "summary": "List the Six Strategic Pillars",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Strategic pillars JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/PillarsList" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    },
+    "/api/research.json": {
+      "get": {
+        "operationId": "listResearchPublications",
+        "summary": "List empirical research studies and DOIs",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Research studies JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ResearchList" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    },
+    "/api/health.json": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Check API availability",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Health check status", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/HealthStatus" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    }
+  }
+}

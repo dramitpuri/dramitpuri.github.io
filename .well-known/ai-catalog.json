@@ -1,0 +1,76 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Dr. Amit Puri Foundation",
+    "url": "https://www.dramitpurifoundation.org/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:mcp",
+      "displayName": "Dr. Amit Puri Foundation MCP Server",
+      "description": "Streamable HTTP MCP server exposing the Six Strategic Pillars, Ingenuity Ladder framework, and empirical research publications.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.dramitpurifoundation.org/mcp/server-card",
+      "representativeQueries": [
+        "Explain the Six Strategic Pillars of the Dr. Amit Puri Foundation",
+        "Summarize The Ingenuity Ladder theory of change",
+        "List Dr. Amit Puri's empirical research papers and DOIs"
+      ]
+    },
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:a2a",
+      "displayName": "Dr. Amit Puri Foundation A2A Agent",
+      "description": "Agent-to-Agent (A2A) JSON-RPC interface for querying Foundation mission, pillars, and research.",
+      "type": "application/json",
+      "url": "https://www.dramitpurifoundation.org/.well-known/agent-card.json",
+      "representativeQueries": [
+        "How does Pillar VI connect Physical AI with Arts & Creative Expression?",
+        "What are the findings of the Hybrid Search & RAG Architecture study?"
+      ]
+    },
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:api-catalog",
+      "displayName": "Dr. Amit Puri Foundation API Catalog (RFC 9727)",
+      "description": "RFC 9727 linkset catalog linking OpenAPI 3.1 spec, agent docs, MCP card, and health check.",
+      "type": "application/linkset+json",
+      "url": "https://www.dramitpurifoundation.org/.well-known/api-catalog",
+      "representativeQueries": [
+        "Discover API endpoints on dramitpurifoundation.org",
+        "Retrieve OpenAPI specification for Dr. Amit Puri Foundation"
+      ]
+    },
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:openapi",
+      "displayName": "Dr. Amit Puri Foundation OpenAPI 3.1 Spec",
+      "description": "OpenAPI 3.1 specification for read-only Foundation JSON endpoints.",
+      "type": "application/openapi+json",
+      "url": "https://www.dramitpurifoundation.org/openapi.json",
+      "representativeQueries": [
+        "Get OpenAPI schema for /api/foundation.json, /api/pillars.json, and /api/research.json",
+        "Inspect Foundation API response schemas"
+      ]
+    },
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:agent-skills",
+      "displayName": "Dr. Amit Puri Foundation Agent Skills Index",
+      "description": "RFC v0.2.0 agent skills index with SHA-256 verified SKILL.md instructions.",
+      "type": "application/json",
+      "url": "https://www.dramitpurifoundation.org/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "Fetch SKILL.md instructions for dramitpurifoundation.org",
+        "Verify SHA-256 digest of Foundation agent skill"
+      ]
+    },
+    {
+      "identifier": "urn:air:dramitpurifoundation.org:foundation:llms-txt",
+      "displayName": "Dr. Amit Puri Foundation LLMs Guide",
+      "description": "Concise Markdown summary and endpoint index for AI agents.",
+      "type": "text/markdown",
+      "url": "https://www.dramitpurifoundation.org/llms.txt",
+      "representativeQueries": [
+        "Summarize the Dr. Amit Puri Foundation mission and pillars",
+        "Find Markdown and JSON endpoints for dramitpurifoundation.org"
+      ]
+    }
+  ]
+}

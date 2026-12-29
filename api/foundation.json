@@ -1,0 +1,27 @@
+{
+  "name": "Dr. Amit Puri Foundation",
+  "tagline": "Amplifying Human Ingenuity in the Age of AI",
+  "established": "2026",
+  "url": "https://www.dramitpurifoundation.org/",
+  "email": "info@amitpuri.com",
+  "founder": {
+    "name": "Dr. Amit Puri",
+    "url": "https://www.amitpuri.com/",
+    "orcid": "https://orcid.org/0000-0002-6576-2984"
+  },
+  "theory_of_change": {
+    "name": "The Ingenuity Ladder",
+    "tiers": [
+      { "tier": "Tier I", "name": "Foundational (Communicative) Skills", "ai_role": "Coach and feedback mirror; human performs the reps" },
+      { "tier": "Tier II", "name": "Reflective (Conscious) Capacities", "ai_role": "Structured reflective mirror; human retains metacognition" },
+      { "tier": "Tier III", "name": "Advanced (Generative) Mastery", "ai_role": "Collaborative accelerator; human holds taste and judgment" }
+    ]
+  },
+  "affiliates": [
+    { "name": "Dr. Amit Puri", "url": "https://www.amitpuri.com/" },
+    { "name": "Open AGI Stack", "url": "https://openagistack.com/" },
+    { "name": "The IoT World", "url": "https://www.theiotworld.io/" },
+    { "name": "OpenAGI News", "url": "https://www.openagi.news/" },
+    { "name": "Gita Samvad", "url": "https://shrimadbhagavadgita.org/" }
+  ]
+}

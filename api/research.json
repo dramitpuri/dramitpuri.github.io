@@ -1,0 +1,29 @@
+{
+  "count": 3,
+  "author": "Dr. Amit Puri",
+  "papers": [
+    {
+      "id": "hybrid-search-rag",
+      "title": "Hybrid Retrieval Strategies for Retrieval-Augmented Generation over Scientific PDF Corpora: An Empirical Comparison",
+      "year": "2025",
+      "url": "https://www.dramitpurifoundation.org/research/hybrid-search-rag-architecture/",
+      "summary": "Systematic evaluation of 18 retrieval strategies across 44 scientific PDFs (9,558 chunks)."
+    },
+    {
+      "id": "cloud-transformation-lcnc",
+      "title": "Cloud Transformation and Low-Code/No-Code Platforms",
+      "year": "2024",
+      "doi": "10.13140/RG.2.2.31414.82247",
+      "url": "https://www.dramitpurifoundation.org/research/cloud-transformation-lcnc/",
+      "summary": "DBA research (SSBM Geneva) evaluating 448 LCNC platforms, 31.04% TCO savings model, and 31-metric evaluation framework."
+    },
+    {
+      "id": "code-smells-microservices",
+      "title": "Trends in Code Smells: Microservices vs. Monoliths",
+      "year": "2021",
+      "doi": "10.13140/RG.2.2.21689.65126",
+      "url": "https://www.dramitpurifoundation.org/research/code-smells-microservices-vs-monoliths/",
+      "summary": "MS Data Science dissertation (LJMU) comparing 754 monolith versions vs microservices."
+    }
+  ]
+}

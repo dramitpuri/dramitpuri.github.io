@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "dramitpurifoundation",
+      "type": "skill-md",
+      "description": "Query the Dr. Amit Puri Foundation mission, Ingenuity Ladder framework, Six Strategic Pillars, and empirical research publications.",
+      "url": "/.well-known/agent-skills/dramitpurifoundation/SKILL.md",
+      "digest": "sha256:4c1d02db60ff72f3c68652cf131358e9f08aa41d9f843426d773f7b42b3942af"
+    }
+  ]
+}
